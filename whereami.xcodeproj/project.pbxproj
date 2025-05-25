@@ -29,9 +29,22 @@
 		82D476B72DE3768400A5F288 /* whereamiUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = whereamiUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		82D476D62DE3BD9500A5F288 /* Exceptions for "whereami" folder in "whereami" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 82D4769F2DE3768200A5F288 /* whereami */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		82D476A22DE3768200A5F288 /* whereami */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				82D476D62DE3BD9500A5F288 /* Exceptions for "whereami" folder in "whereami" target */,
+			);
 			path = whereami;
 			sourceTree = "<group>";
 		};
@@ -78,6 +91,7 @@
 				82D476A22DE3768200A5F288 /* whereami */,
 				82D476B02DE3768400A5F288 /* whereamiTests */,
 				82D476BA2DE3768400A5F288 /* whereamiUITests */,
+				82D476D02DE3BA2C00A5F288 /* Frameworks */,
 				82D476A12DE3768200A5F288 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +104,13 @@
 				82D476B72DE3768400A5F288 /* whereamiUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		82D476D02DE3BA2C00A5F288 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -395,8 +416,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 384WQWRSHZ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = whereami/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -422,8 +445,10 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 384WQWRSHZ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = whereami/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;

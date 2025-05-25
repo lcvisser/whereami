@@ -8,7 +8,9 @@
 import SwiftUI
 
 struct ContentView: View {
-    var body: some View {
+    @ObservedObject var locationHandler = LocationHandler()
+    
+    var body: some View {        
         VStack {
             Text("Current position")
                 .font(.title)
@@ -16,27 +18,27 @@ struct ContentView: View {
             Divider()
             HStack {
                 Text("Latitude:")
-                Text("52 N")
+                Text("\(locationHandler.lastLocation.coordinate.latitude)")
                     .fontWeight(.bold)
             }
             HStack {
                 Text("Longitude:")
-                Text("4 E")
+                Text("\(locationHandler.lastLocation.coordinate.longitude)")
                     .fontWeight(.bold)
             }
             HStack {
-                Text("Altitude")
-                Text("42 m")
+                Text("Altitude:")
+                Text("\(locationHandler.lastLocation.altitude)")
                     .fontWeight(.bold)
             }
             HStack {
                 Text("Heading:")
-                Text("NE")
+                Text("\(locationHandler.lastLocation.course)")
                     .fontWeight(.bold)
             }
             HStack {
                 Text("Speed:")
-                Text("5 m/s")
+                Text("\(locationHandler.lastLocation.speed)")
                     .fontWeight(.bold)
             }
         }

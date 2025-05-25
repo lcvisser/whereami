@@ -1,0 +1,41 @@
+{
+  "configurations" : [
+    {
+      "id" : "7096F662-95A9-451E-8B49-F7783031D496",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "locationScenario" : {
+      "identifier" : "Berlin, Germany",
+      "referenceType" : "built-in"
+    },
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:whereami.xcodeproj",
+      "identifier" : "82D4769F2DE3768200A5F288",
+      "name" : "whereami"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:whereami.xcodeproj",
+        "identifier" : "82D476AC2DE3768400A5F288",
+        "name" : "whereamiTests"
+      }
+    },
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:whereami.xcodeproj",
+        "identifier" : "82D476B62DE3768400A5F288",
+        "name" : "whereamiUITests"
+      }
+    }
+  ],
+  "version" : 1
+}
