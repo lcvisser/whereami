@@ -13,14 +13,13 @@
 import CoreLocation
 import SwiftUI
 
-class LocationHandler: NSObject, ObservableObject, CLLocationManagerDelegate {
 
+class LocationHandler: NSObject, ObservableObject, CLLocationManagerDelegate {
     private let manager = CLLocationManager()
  
     @Published var lastLocation = CLLocation()
         
     override init() {
-        print("LocationHandler::init()")
         super.init()
         self.manager.delegate = self
         self.manager.desiredAccuracy = kCLLocationAccuracyBest
@@ -34,7 +33,6 @@ class LocationHandler: NSObject, ObservableObject, CLLocationManagerDelegate {
     }
     
     func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
-        print("locationHandler::locationManager()")
         guard let location = locations.last else {
             return
         }
